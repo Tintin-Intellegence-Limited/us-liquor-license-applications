@@ -1,14 +1,103 @@
 filed,metro,city,name,street,type
+2026-11-23,houston,Katy,Ember Plus Lotus,S Mason Rd,restaurant
+2026-11-22,dallas-fort-worth,Fort Worth,Turmeric,Bryant Irvin Rd,restaurant
+2026-11-22,houston,Katy,La Llorona Cantina,W Little York Rd,restaurant
+2026-11-21,fairfield-ct,Fairfield,Flipside Burgers & Bar,Post Rd,restaurant
+2026-11-20,dallas-fort-worth,Denton,Cafe Up,Eagle Dr,restaurant
+2026-11-20,dallas-fort-worth,Dallas,El Patron Sports Grill,W Northwest Hwy Ste. 108,bar
+2026-11-20,dallas-fort-worth,Frisco,Jonny's Pizza New York Style,Dallas Pkwy,restaurant
+2026-11-20,houston,Houston,Apres Htx,San Felipe St,restaurant
+2026-11-20,long-island,Massapequa,Phils Pizza,Hicksville Rd,restaurant
+2026-11-20,new-york,New York,Not As Bitter,E 10th St,bar
+2026-11-20,phoenix,Glendale,The 4th Official Fc,W Pinnacle Peak Road,restaurant
+2026-11-20,rochester,Spencerport,The Edge,Ogden Parma Town Line Rd,restaurant
+2026-11-19,austin,Leander,Foxtail Coffee,Bulbine Dr,restaurant
+2026-11-19,austin,Liberty Hill,Quesa Lab,W State Hwy 29,restaurant
+2026-11-19,buffalo,Lancaster,Jillian Lillians,Broadway St,bar
+2026-11-19,dallas-fort-worth,Plano,Cap'T Loui Plano,N Central Expy,restaurant
+2026-11-19,dallas-fort-worth,Grand Prairie,Roots Chicken Shak,S State Hwy 161,bar
+2026-11-19,dallas-fort-worth,Dallas,Tupinamba Cafe,N Central Expy,restaurant
+2026-11-19,houston,Katy,Parrilla Colombiana Katy,Clay Rd suite O and P,bar
+2026-11-19,los-angeles,Pasadena,Korean Bbq,N Raymond Ave,restaurant
+2026-11-19,new-york,Bayside,En Omakase,Bell Blvd,restaurant
+2026-11-19,new-york,Brooklyn,KGC Pilates and Wellness Club,Flatbush Ave,bar
+2026-11-19,new-york,New York,M,E 5th St,bar
+2026-11-19,new-york,New York,Perros Y Vainas,W 32nd St,bar
+2026-11-19,new-york,New York,The Winters Coming,7th Ave,bar
+2026-11-19,rochester,Piffard,Wadsworth Grill,Main St,bar
+2026-11-19,syracuse,Pulaski,Table 12 Bistro,Salina St,restaurant
+2026-11-19,westchester,Harrison,Harrison Meadows Country Club,North St,bar
+2026-11-19,westchester,Mount Kisco,Pollo El Granjero Bar & Grill,E Main St,restaurant
+2026-11-18,buffalo,West Seneca,Armstrong's Taphouse,Orchard Park Rd Unit 2,bar
+2026-11-18,buffalo,Buffalo,Central Park Grill,Main St,bar
+2026-11-18,buffalo,Buffalo,Sundog Elmwood,Elmwood Ave,bar
+2026-11-18,dallas-fort-worth,Colleyville,Bush League Bar And Grill,Colleyville Blvd,restaurant
+2026-11-18,dallas-fort-worth,Dallas,Jasford Group Llc Dba Arandas Bar & Grill,2nd Ave,restaurant
+2026-11-18,fairfield-ct,Stamford,Angan Indian Cuisine,Atlantic Street,restaurant
+2026-11-18,houston,Porter,1314 Flea Market & Fun,Fm1314,bar
+2026-11-18,houston,Houston,Ambassador Chinese Restaurant,Richmond Ave,bar
+2026-11-18,houston,Humble,Hangar 59 Icehouse,Greens Rd,bar
+2026-11-18,long-island,Lynbrook,Salsa Mexicana Cocina & Margarita Bar,Atlantic Ave,restaurant
+2026-11-18,long-island,East Meadow,Spice Gardens Bar & Grill,Merrick Ave,restaurant
+2026-11-18,los-angeles,Quartz Hill,Happy Hours Bar & Grill,50Th St W,restaurant
+2026-11-18,los-angeles,Commerce,Nicolas Nightclub,S Gerhart Ave,bar
+2026-11-18,new-york,New York,Berenjak,Lafayette St,restaurant
+2026-11-18,new-york,Brooklyn,Cafe by the Pier,Bay Ridge Ave,bar
+2026-11-18,new-york,New York,La Lupe Tacos,Delancey St,restaurant
+2026-11-18,new-york,New York,Magical Candy Cottage,Broadway,restaurant
+2026-11-18,new-york,Flushing,Zaab Dee,40th Rd,restaurant
+2026-11-18,rochester,Rochester,Mad Hatter Restaurant & Bakery,S Goodman St,restaurant
+2026-11-18,san-antonio,Cibolo,Gringo's Mexican Kitchen No 18,Ih 35,bar
+2026-11-17,austin,Austin,Palm Pizza,E Cesar Chavez St Ste B,restaurant
+2026-11-17,buffalo,North Tonawanda,Mi Pueblo Cantina,Webster St,restaurant
+2026-11-17,dallas-fort-worth,Fort Worth,Fire Pot,SW Loop 820,bar
+2026-11-17,dallas-fort-worth,Dallas,Northwood Club,Alpha Rd,bar
+2026-11-17,dallas-fort-worth,Dallas,Pho Vietz Seafood & Grill,Inwood Rd,bar
+2026-11-17,dallas-fort-worth,Arlington,Sushi Cafe,S Cooper St,restaurant
+2026-11-17,dallas-fort-worth,Dallas,The Tipsy Lounge Dtx,Ross Ave Ste 130,bar
+2026-11-17,dallas-fort-worth,Plano,Toyota Plano Hq #C4,Headquarters Dr,bar
+2026-11-17,fairfield-ct,Sandy Hook,Little Figs Cottage Bistro,Center Street,restaurant
+2026-11-17,houston,Richmond,Blazin' Up,Thompson Rd,restaurant
+2026-11-17,houston,Houston,Doubletree Houston Galleria Area,Westheimer Rd,bar
+2026-11-17,houston,Webster,Laurenzo's El Tiempo Cantina,Gulf Fwy,restaurant
+2026-11-17,houston,Spring,The Barn,Stuebner Airline Rd,restaurant
+2026-11-17,new-york,Woodside,Balkan Soul,47th St,bar
+2026-11-17,new-york,New York,Crab House Union Square,E 13th St,restaurant
+2026-11-17,new-york,Brooklyn,Fumo Williamsburg,Berry St,restaurant
+2026-11-17,new-york,New York,Il Gigante,2nd Ave,restaurant
+2026-11-17,new-york,Jamaica,Plaza Premium First,JFK International Airport Terminal 1,bar
+2026-11-17,new-york,Brooklyn,Semina,Broadway,restaurant
+2026-11-17,rochester,Rochester,Pyramids Social,Pixley Rd,restaurant
+2026-11-17,san-antonio,Seguin,Alocubano,E Kingsbury St,restaurant
+2026-11-17,san-antonio,Live Oak,Crawfish King,Shin Oak Dr,restaurant
+2026-11-16,austin,Austin,Prime 137,E 6th St,bar
+2026-11-16,austin,Austin,Zzim Korean Grill,N Lamar Blvd STE B204,bar
+2026-11-16,dallas-fort-worth,Argyle,Denton County Brewing Company At The Farmhouse,Homestead Way,restaurant
+2026-11-16,dallas-fort-worth,Little Elm,Karva Little Elm,E Eldorado Pkwy,restaurant
+2026-11-16,houston,Houston,Compass Bar & Grill,North Fwy,bar
+2026-11-16,houston,Houston,Cowboy Japanese Bbq,Westheimer Rd,restaurant
+2026-11-16,houston,Montgomery,Naked Turtle,Hwy 105 W,bar
+2026-11-16,houston,Houston,The Mexican,Post Oak Blvd,restaurant
+2026-11-16,hudson-valley,Poughquag,21 Burgers and Wings,Route 55,restaurant
+2026-11-16,los-angeles,Pasadena,Round 1 Bowling & Arcade/yuu Japanese Food Hall,E Colorado Blvd,restaurant
+2026-11-16,new-york,Staten Island,East Hana Sushi & Ramen,Akron St Ste 9&10,restaurant
+2026-11-16,new-york,Rego Park,Goodland Pickleball,Queens Blvd Ste 101,bar
+2026-11-16,new-york,New York,Uptown Central,Broadway,restaurant
+2026-11-16,rochester,Victor,Bright Flite,School St Ste 100,restaurant
+2026-11-16,san-antonio,Fair Oaks Ranch,Cinco De Mayo,Leslie Pfeiffer Dr,bar
+2026-11-16,san-antonio,San Antonio,Tiu Steppis Pizza Pasta & Pie,W Loop 1604 N,bar
 2026-11-15,houston,Houston,Daiquiris & Cloudz,Southwest Fwy,restaurant
 2026-11-14,phoenix,Phoenix,Sushinola Roll Experiencia Bar,N. 75th Avenue,restaurant
-2026-11-13,austin,Austin,Isan Zaap Thai Kitchen,S Lamar Blvd Apt 1085,bar
+2026-11-14,phoenix,Phoenix,Turquoise Wine Bar on 67th,N. 67th Avenue,restaurant
+2026-11-13,austin,Austin,Isan Zaap Thai Kitchen,S Lamar Blvd Apt 1085,restaurant
 2026-11-13,capital-region,Malta,Hp Bistro,State Farm Pl,restaurant
 2026-11-13,capital-region,Troy,Troy Sushi Bistro,4th St,restaurant
 2026-11-13,dallas-fort-worth,Dallas,Dfw Bartending Llc Dba Ft Hospitality,Martin Luther King Jr Blvd,bar
 2026-11-13,dallas-fort-worth,Dallas,The Melodeon Jazz Lounge,Oak Lawn Ave,restaurant
-2026-11-13,dallas-fort-worth,Plano,Umi Umi,K Ave Ste 400,bar
+2026-11-13,dallas-fort-worth,Plano,Umi Umi,K Ave Ste 400,restaurant
 2026-11-13,houston,Richmond,810 Entertainment,Fm 1093 Rd,bar
-2026-11-13,houston,Houston,Cactus Club Cafe,Post Oak Blvd. Ste. 2-110,restaurant
+2026-11-13,houston,Houston,Cactus Club Cafe,Post Oak Blvd. Ste. 2-110,bar
+2026-11-13,houston,Houston,Tacos Frontera,Westheimer Rd #300,bar
 2026-11-13,long-island,Riverhead,Shampaige Island Cuisine,E Main St,restaurant
 2026-11-13,long-island,Hempstead,Trinity Opulence,Fulton Ave,restaurant
 2026-11-13,long-island,Lynbrook,Trinity Restaurant & Bar,Lakeview Ave,restaurant
@@ -22,7 +111,6 @@ filed,metro,city,name,street,type
 2026-11-13,san-antonio,San Antonio,Al Carbon #3,Nacogdoches Rd,bar
 2026-11-12,buffalo,North Tonawanda,Fattey Beer Company,Niagara Falls Blvd,bar
 2026-11-12,hudson-valley,Spring Valley,Bonsai,Spring Valley Market Pl,restaurant
-2026-11-12,long-island,Smithtown,Chop Shop Bar and Grill,E Main St,restaurant
 2026-11-12,long-island,Levittown,L V Nail Lounge,Hempstead tpke,bar
 2026-11-12,long-island,Sayville,The Pickleball Hall,N Main St,bar
 2026-11-12,los-angeles,Canoga Park,Din Tai Fung,Topanga Canyon Blvd,restaurant
@@ -33,9 +121,10 @@ filed,metro,city,name,street,type
 2026-11-12,new-york,Bronx,Jarto E Sushi,Mosholu Ave,restaurant
 2026-11-12,new-york,Flushington,Pho Star,Northern Blvd,restaurant
 2026-11-12,new-york,Brooklyn,Ramirez Al Carbon,Smith St,restaurant
+2026-11-12,phoenix,Litchfield Park,Element 29/copper Bar,W Village Parkway,restaurant
 2026-11-12,san-antonio,San Antonio,Tacos Dos Carnales Mexican Restaurant,Nacogdoches Rd,restaurant
 2026-11-12,westchester,Port Chester,Salt Coastal American Grill,Putnam Ave,restaurant
-2026-11-11,dallas-fort-worth,Denton,Royal Yum,Sunset St,bar
+2026-11-11,dallas-fort-worth,Denton,Royal Yum,Sunset St,restaurant
 2026-11-11,fairfield-ct,Monroe,Aldini's,Monroe Turnpike,restaurant
 2026-11-11,houston,Houston,Nile Palace,Barker Cypress Rd,restaurant
 2026-11-10,austin,Leander,Lc Leander Goat,Lifestyle Communities Dr,restaurant
@@ -56,9 +145,10 @@ filed,metro,city,name,street,type
 2026-11-10,san-antonio,New Braunfels,Comal Boil Shack,Fm 306,restaurant
 2026-11-10,san-antonio,San Antonio,Ray & Josephine,E Houston St,restaurant
 2026-11-10,westchester,Rye,Kellys Sea Level,Midland Ave,restaurant
-2026-11-09,dallas-fort-worth,Grand Prairie,Buenos Dias Mexican Restaurant,N Belt Line Rd,bar
+2026-11-09,dallas-fort-worth,Grand Prairie,Buenos Dias Mexican Restaurant,N Belt Line Rd,restaurant
 2026-11-09,los-angeles,Diamond Bar,Seoul Bbq,Brea Canyon Rd,restaurant
 2026-11-09,new-york,Brooklyn,Konya,Kent Ave,restaurant
+2026-11-09,phoenix,Mesa,Mountain Bridge Community Association,E Mountain Bridge Drive,restaurant
 2026-11-09,phoenix,Cave Creek,Salt & Lime Modern Mexican Grill,N Tatum Boulevard #a7,restaurant
 2026-11-09,san-antonio,New Braunfels,Gruene Saloon,Gruene Rd,bar
 2026-11-09,syracuse,Syracuse,Sait Urban Atelier,Dell St,restaurant
@@ -108,6 +198,7 @@ filed,metro,city,name,street,type
 2026-11-06,phoenix,Phoenix,P V Pie & Wine,E. Shea Boulevard #104,restaurant
 2026-11-06,phoenix,Gilbert,Power Ranch Community Association/ccmc,E Haven Crest Drive,restaurant
 2026-11-06,phoenix,Gilbert,Power Ranch Community Association/ccmc (the Barn),S Autumn Drive,restaurant
+2026-11-06,phoenix,Cave Creek,Raven Gastropub,N Cave Creek Road #132,restaurant
 2026-11-06,phoenix,Phoenix,The Wild Thaiger,N. Central Ave,restaurant
 2026-11-06,rochester,Rochester,Big Daddy BBQ,Brooks Ave,restaurant
 2026-11-06,rochester,Canandaigua,Bon Ami French Bistro,S Main St,bar
@@ -115,8 +206,7 @@ filed,metro,city,name,street,type
 2026-11-06,san-antonio,San Antonio,Landa Brunch & Bistro,Stone Oak Pkwy STE 103,bar
 2026-11-05,buffalo,Tonawanda,292 Slide Bar & Grill,Elmwood Ave,bar
 2026-11-05,dallas-fort-worth,Dallas,Cactus Mexican Cuisine,ferndale ave,restaurant
-2026-11-05,dallas-fort-worth,Allen,Hat Creek Burger Company,E Exchange Pkwy,restaurant
-2026-11-05,houston,Houston,Midwest Coney Connection,Westheimer Rd,restaurant
+2026-11-05,dallas-fort-worth,Allen,Hat Creek Burger Company,E Exchange Pkwy,bar
 2026-11-05,houston,Missouri City,Pitstop Express #71,Fort Bend Pkwy,restaurant
 2026-11-05,houston,Houston,Rio Bravo Super Mercado,W Rankin Rd,restaurant
 2026-11-05,hudson-valley,Nyack,Golden Mushroom,N Highland Ave,restaurant
@@ -135,6 +225,7 @@ filed,metro,city,name,street,type
 2026-11-04,buffalo,West Seneca,Rockin Buffalo Saloon,Union Rd,bar
 2026-11-04,capital-region,Troy,Krisp,4th St,restaurant
 2026-11-04,houston,Houston,Heights Golf Club,N Main St,bar
+2026-11-04,houston,Conroe,Pie In The Sky Pie,N Loop 336 W,bar
 2026-11-04,houston,Stafford,Pour House Pub,W Airport Blvd,bar
 2026-11-04,houston,Houston,Taizzi Sushi,Northwest Freeway,restaurant
 2026-11-04,houston,Houston,The Showroom,Breton Ridge St,restaurant
@@ -150,14 +241,15 @@ filed,metro,city,name,street,type
 2026-11-04,new-york,Brooklyn,Piccoli Trattoria,6th Ave,restaurant
 2026-11-04,new-york,New York,Selfup Cooking Classes,5th Ave Fl 6,restaurant
 2026-11-04,phoenix,Phoenix,B+S Korean BBQ & Hot Pot,E. Union Hills Drive #D4-8,restaurant
+2026-11-04,phoenix,Scottsdale,Uncommon Spirits,N 78th Street Suite 105,restaurant
 2026-11-04,phoenix,Phoenix,Zipps Sports Grill,E. Mayo Blvd. #F07,restaurant
 2026-11-04,syracuse,Syracuse,Hot Pot 315 & Korean BBQ,Destiny Usa Dr,restaurant
 2026-11-03,austin,Round Rock,Eggs Up Grill,Greenlawn Blvd Suite 100,restaurant
 2026-11-03,austin,Thorndale,Hare Wedding Event Center,Fm 1063,restaurant
-2026-11-03,dallas-fort-worth,Dallas,Oak & Stone,Belt Line Rd,restaurant
+2026-11-03,dallas-fort-worth,Dallas,Oak & Stone,Belt Line Rd,bar
 2026-11-03,dallas-fort-worth,Richardson,Taqueria Tepito,N Jupiter Rd,restaurant
 2026-11-03,houston,Houston,Daiquiri Island To Go,Northwest Fwy,restaurant
-2026-11-03,houston,Houston,Hudson House,Gessner Rd Ste 290,restaurant
+2026-11-03,houston,Houston,Hudson House,Gessner Rd Ste 290,bar
 2026-11-03,houston,Tomball,Suxico #2,Kuykendahl Rd Suite D,restaurant
 2026-11-03,hudson-valley,Slate Hill,Cibo E Vino Eleganti,Route 6,restaurant
 2026-11-03,long-island,Huntington Station,Hammer and Nails Long Island,Walt Whitman Rd,bar
@@ -168,7 +260,8 @@ filed,metro,city,name,street,type
 2026-11-03,phoenix,Avondale,Mj Mercado Del Valle,N Central Avenue,restaurant
 2026-11-02,austin,Austin,Peche,W 4th St Ste B,restaurant
 2026-11-02,buffalo,Lackawanna,Jokers Bar & Grille,Electric Ave,bar
-2026-11-02,dallas-fort-worth,Dallas,Clark's,Buena Vista St,bar
+2026-11-02,dallas-fort-worth,Dallas,Clark's,Buena Vista St,restaurant
+2026-11-02,dallas-fort-worth,Little Elm,Latin Market Venezuelan Treats,E Eldorado Pkwy,restaurant
 2026-11-02,dallas-fort-worth,Plano,Nippon Curry,N Central Expy,restaurant
 2026-11-02,houston,Houston,Pantera Rosa,Airline Dr,restaurant
 2026-11-02,houston,Houston,Playground,Main St,bar
@@ -192,9 +285,9 @@ filed,metro,city,name,street,type
 2026-10-29,austin,Lakeway,West Austin Social,RR 620 South,restaurant
 2026-10-29,dallas-fort-worth,Arlington,Burattino Brick Oven Pizza,S Cooper St,restaurant
 2026-10-29,dallas-fort-worth,Cedar Hill,Campuzano's Fine Mexican Food,W Belt Line Rd,restaurant
-2026-10-29,dallas-fort-worth,Arlington,Costa Del Sol Restaurante 2,E Abram St,bar
+2026-10-29,dallas-fort-worth,Arlington,Costa Del Sol Restaurante 2,E Abram St,restaurant
 2026-10-29,dallas-fort-worth,Denton,Fine Arts Theatre Denton,N Elm St,bar
-2026-10-29,dallas-fort-worth,Dallas,Sasa Sushi Uptown,N Akard St Ste 230,bar
+2026-10-29,dallas-fort-worth,Dallas,Sasa Sushi Uptown,N Akard St Ste 230,restaurant
 2026-10-29,houston,Conroe,Conroe Ice House,N Loop 336 E,bar
 2026-10-29,houston,Houston,Needle And Notes Vinyl Lounge,FM 529 Rd suite 200,bar
 2026-10-29,houston,Humble,Rico's Kitchen And Lounge,N Sam Houston Pkwy E,bar
@@ -204,6 +297,7 @@ filed,metro,city,name,street,type
 2026-10-29,los-angeles,Huntington Park,Toro Meat & Seafood,E Gage Ave,restaurant
 2026-10-29,phoenix,Phoenix,JP McGurkees Sandwich Shop,N. 15th Avenue,restaurant
 2026-10-29,phoenix,Chandler,La Salsita Tacos & Tequila,S Arizona Avenue Ste 1,restaurant
+2026-10-29,phoenix,Avondale,Mexico In A Glass,N 127th Avenue Suite 100,restaurant
 2026-10-28,buffalo,Clarence Center,Gerties,Goodrich Rd,restaurant
 2026-10-28,buffalo,Grand Island,Osteria/Occassions/Osteria 166,Whitehaven Rd,restaurant
 2026-10-28,dallas-fort-worth,Grand Prairie,Black Bear Diner,S Highway 161,restaurant
@@ -214,12 +308,13 @@ filed,metro,city,name,street,type
 2026-10-28,los-angeles,Rowland Heights,Nanchang House,Colima Rd,restaurant
 2026-10-28,los-angeles,Rowland Heights,One Tofu Grill,Colima Rd,restaurant
 2026-10-28,new-york,New York,Sora Siam,3rd Ave,restaurant
+2026-10-28,new-york,New York,Trattoria Dell'Atre,7th Ave,restaurant
 2026-10-28,phoenix,Gilbert,Ohso Brewery,N Gilbert Road,bar
 2026-10-28,phoenix,Peoria,Slater Stays,W Calavar Road,restaurant
 2026-10-28,rochester,Lyons,Gabriel's Italian Comfort,Canal St,restaurant
 2026-10-28,waco-temple,Temple,Z&A Partners Llc Dba The Huddle,Honeysuckle,restaurant
 2026-10-27,austin,Austin,Tandoori Lounge,S Congress Ave Ste 150,bar
-2026-10-27,houston,Houston,Bar Louie 1505,Baybrook Mall,restaurant
+2026-10-27,houston,Houston,Bar Louie 1505,Baybrook Mall,bar
 2026-10-27,houston,La Porte,The Thirsty Armadillo,S Broadway St,bar
 2026-10-27,houston,Spring,The Usual Bar And Lounge,Farm to Market 2920,bar
 2026-10-27,houston,Houston,Wallisville Icehouse,Wallisville Rd,bar
@@ -239,7 +334,7 @@ filed,metro,city,name,street,type
 2026-10-26,buffalo,Buffalo,Amelia;s Barrel & Board,Saint James Pl,bar
 2026-10-26,dallas-fort-worth,Dallas,5202 W Lovers Lane Dallas Tx 75209,W Lovers Ln,restaurant
 2026-10-26,dallas-fort-worth,Lewisville,Bluefin,S Stemmons Fwy,bar
-2026-10-26,houston,Sugar Land,Miyagi Sushi Hibachi,Hwy 6,restaurant
+2026-10-26,houston,Sugar Land,Miyagi Sushi Hibachi,Hwy 6,bar
 2026-10-26,houston,Houston,The Vue,Travis St,restaurant
 2026-10-26,hudson-valley,Pine Hill,Pine Hill Arms Restaurant,Main St,restaurant
 2026-10-26,los-angeles,Los Angeles,Hera,W 8Th St,restaurant
@@ -249,98 +344,3 @@ filed,metro,city,name,street,type
 2026-10-26,phoenix,Scottsdale,Living Room Wine Cafe & Lounge,N Pima Road,restaurant
 2026-10-26,san-antonio,San Antonio,O'Neill's Inflight Catering,Cee Gee Ln,restaurant
 2026-10-25,phoenix,Avondale,Board & Brush,W Rancho Santa Fe Boulevard Ste #113,restaurant
-2026-10-23,austin,Buda,Treze,Main St,restaurant
-2026-10-23,houston,Houston,Lincoln Bar Midtown,Gray Street,restaurant
-2026-10-23,long-island,Great Neck,Gaslong Thai Restaurant,Middle Neck Rd,restaurant
-2026-10-23,long-island,Manhasset,Manhasset Cinemas,Plandome Rd,bar
-2026-10-23,long-island,Hempstead,Santa Ana Deli Y Pupseria,Fulton Ave,bar
-2026-10-23,los-angeles,Santa Clarita,Crepissima Kitchen,Lyons Ave,restaurant
-2026-10-23,los-angeles,Glendale,Lil'z Cafe,N Kenilworth Ave,restaurant
-2026-10-23,new-york,New York,Blue Ribbon Sushi,E 61st St,restaurant
-2026-10-23,new-york,Brooklyn,Island Theory Restaurant & Bar,Franklin Ave,restaurant
-2026-10-23,new-york,New York,Langan's Cellar,W 47th St,restaurant
-2026-10-23,new-york,New York,Mesa Bar,Front St,bar
-2026-10-23,new-york,New York,Only the Wild Ones,Kenmare St,bar
-2026-10-23,new-york,Long Island City,Puck Fair Public House,Vernon Blvd,restaurant
-2026-10-23,new-york,Brooklyn,Sad Young Boy,Bushwick Ave,restaurant
-2026-10-23,new-york,Brooklyn,Tbili Cafe,Lorimer St,bar
-2026-10-23,phoenix,Tempe,Mill's Modern Social,E Broadway Road,restaurant
-2026-10-23,rochester,Caledonia,Las Brasas Grill Mexican Restaurant,Main St,restaurant
-2026-10-22,austin,Austin,Tema,Congress Ave,bar
-2026-10-22,dallas-fort-worth,Fort Worth,The Gaucho,NW Loop 820,restaurant
-2026-10-22,houston,Houston,Armor &,Louisiana St,restaurant
-2026-10-22,long-island,Oceanside,Candice's Food For The Soul,Long Beach Rd,restaurant
-2026-10-22,long-island,Port Jefferson,My Towns Cafe,E Main St,restaurant
-2026-10-22,long-island,Kings Park,Relish,Pulaski Rd,restaurant
-2026-10-22,los-angeles,Hawaiian Gardens,Bts Yoojung,Carson St,restaurant
-2026-10-22,los-angeles,Malibu,Ela Greek Malibu,Pacific Coast Hwy,restaurant
-2026-10-22,los-angeles,Bellflower,Lo'roko Pupuseria & Grill,Rosecrans Ave,restaurant
-2026-10-22,los-angeles,Santa Clarita,Round 1 Bowling & Arcade,Valencia Blvd,restaurant
-2026-10-22,los-angeles,Long Beach,Six Ssense,E 2Nd St,restaurant
-2026-10-22,new-york,New York,Felice Pasta Bar,3rd Ave Ste 500,restaurant
-2026-10-22,new-york,New York,Noona,W 20th St,bar
-2026-10-22,phoenix,Scottsdale,Pinard Wine Bar,N Hayden Road,bar
-2026-10-22,phoenix,Phoenix,Vayals Indian Kitchen,W. Thomas Road,restaurant
-2026-10-22,san-antonio,Leon Valley,Henry's Puffy Tacos,Bandera Rd,restaurant
-2026-10-22,san-antonio,San Antonio,Osaka Teppanyaki Grill & Sushi,Broadway,restaurant
-2026-10-21,austin,Austin,The Portal,Rio Grande St,restaurant
-2026-10-21,dallas-fort-worth,Carrollton,Hon Sushi,E Belt Line Rd,restaurant
-2026-10-21,dallas-fort-worth,Dallas,Micheladas Bar And Grill,Webb Chapel Ext,bar
-2026-10-21,dallas-fort-worth,The Colony,Otako,S Colony Blvd #720,restaurant
-2026-10-21,dallas-fort-worth,Dallas,Pro Touch Sports,E Northwest Hwy,restaurant
-2026-10-21,dallas-fort-worth,Dallas,Royal Oaks Country Club,Greenville Ave,restaurant
-2026-10-21,dallas-fort-worth,Grand Prairie,Stogies The Royal Club,Brady Ln,bar
-2026-10-21,dallas-fort-worth,Mckinney,The Mix Cafe & Kitchen,S Stonebridge Dr,bar
-2026-10-21,houston,Houston,Bread Boat,Richmond Ave,restaurant
-2026-10-21,houston,Porter,Cuba Yo,Highway 59,restaurant
-2026-10-21,houston,Houston,Mai Vang,Bissonnet Street,restaurant
-2026-10-21,houston,Houston,Recharge #1,W Gulf Bank Rd,restaurant
-2026-10-21,los-angeles,Pasadena,Hibiki Bbq,E Colorado Blvd,restaurant
-2026-10-21,los-angeles,Long Beach,La Esquina Provisions,E Carson St,restaurant
-2026-10-21,los-angeles,Long Beach,La Taqueria Brand,Mcgowen St,restaurant
-2026-10-21,new-york,Brooklyn,Ateto,Manhattan Ave,restaurant
-2026-10-21,new-york,Woodside,Cousin Lerry's,Skillman Ave,bar
-2026-10-21,new-york,Brooklyn,Jiu Guo San Xun Barbecue Bar,Fort Hamilton Pkwy,restaurant
-2026-10-21,new-york,Sunnyside,Tacos El Guero,43rd Ave,restaurant
-2026-10-21,phoenix,Gilbert,Four Silos Gilbert,S Higley Road,bar
-2026-10-21,san-antonio,San Antonio,Beau's Diner,S Alamo St,bar
-2026-10-21,san-antonio,San Antonio,Winefest,E Fest St,restaurant
-2026-10-21,waco-temple,Waco,Casa Espanola,Webster Ave,restaurant
-2026-10-20,austin,Georgetown,4Th Quarter Bar & Grill,State Hwy 195 Suite 120,bar
-2026-10-20,buffalo,Buffalo,Bella Via Pizzeria,Kensington Ave,bar
-2026-10-20,dallas-fort-worth,Mckinney,Badmash Taco,S Coit Rd,bar
-2026-10-20,houston,Houston,Biscuits & Butter,Fountain View Dr,restaurant
-2026-10-20,houston,Houston,La Mejor Panaderia Y Cafe,Hillcroft Ave,restaurant
-2026-10-20,los-angeles,San Pedro,Carne San Pedro,S Harbor Blvd,restaurant
-2026-10-20,los-angeles,Downey,Maria's Bar & Grill,1/2 Woodruff Ave,restaurant
-2026-10-20,los-angeles,Pasadena,Qin Noodle,E Colorado Blvd,restaurant
-2026-10-20,new-york,Brooklyn,180 Grammi Nyc,Graham Ave,restaurant
-2026-10-20,new-york,Staten Island,Angelina's Kitchen,Marsh Ave Ste 1806,restaurant
-2026-10-20,new-york,New York,Arte Museum New York,Chelsea Piers,bar
-2026-10-20,new-york,New York,Bukhara Grill,W 58th St,restaurant
-2026-10-20,new-york,Brooklyn,Lab 148,Tompkins Ave,bar
-2026-10-20,new-york,New York,Little Italy Pizza,8th Ave,bar
-2026-10-20,new-york,New York,NoMad Clubhouse,5th Ave,restaurant
-2026-10-20,phoenix,Tempe,Ace Of Wingz,W Baseline Road #1-2,restaurant
-2026-10-20,phoenix,Tempe,Malisay Designs,E Wildermuth Avenue #1082,restaurant
-2026-10-20,phoenix,Gilbert,Maui Fish House Gilbert,S Gilbert Road #106,restaurant
-2026-10-20,phoenix,Scottsdale,Puttshack,N Scottsdale Road #100,bar
-2026-10-20,rochester,Canandaigua,Sakura Japanese Steak House & Sushi Bar,Eastern Blvd,restaurant
-2026-10-20,san-antonio,San Antonio,1902 Venue,E Commerce Street Ste 101,bar
-2026-10-20,san-antonio,San Antonio,2M Bbq,Airport Blvd,restaurant
-2026-10-20,san-antonio,Spring Branch,El Jalisco Mexican Restaurant,state highway 46,restaurant
-2026-10-20,san-antonio,San Antonio,Toro-Ko Sushi Alamo Heights,E Basse Rd,bar
-2026-10-20,waco-temple,Chilton,Casa El Charro Mexican Restaurant Bar And Grill,Golinda Dr,bar
-2026-10-20,westchester,Irvington,Irvington Deli,S Broadway # 3,bar
-2026-10-19,austin,Austin,The Alright,Manor Rd,bar
-2026-10-19,dallas-fort-worth,Carrollton,Zhangliang Malatang,W Frankford Rd,restaurant
-2026-10-19,houston,Houston,Ales & Wines Social,Westheimer Rd Space A1352,restaurant
-2026-10-19,houston,Houston,Clutch- Sugar Room,St Emanuel St,bar
-2026-10-19,houston,Houston,Le Cafe Feuillette,westheimer road,restaurant
-2026-10-19,houston,Houston,Urban Street Market,Texas St Suite A,restaurant
-2026-10-19,houston,Houston,Victory Food Store,S Victory Dr,restaurant
-2026-10-19,los-angeles,South Gate,Regal Edwards South Gate,Garfield Ave,restaurant
-2026-10-19,new-york,New York,Harlem Shake,Amsterdam Ave,bar
-2026-10-19,new-york,New York,Szechuan Gourmet,W 105th St,restaurant
-2026-10-19,new-york,New York,Uka Omakase,W 22nd St,restaurant
-2026-10-19,phoenix,Chandler,Phil's Bbq,W Chandler Boulevard,restaurant
