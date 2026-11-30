@@ -4,26 +4,26 @@ A free, machine-readable list of restaurants and bars that recently filed for a 
 
 This dataset is published by [PourWire](https://pourwire.com/?utm_source=github&utm_medium=dataset), which tracks these filings every day for insurance agents, POS resellers, equipment suppliers and food distributors who sell to new venues.
 
-**Coverage:** 345 filings from 2026-10-25 to 2026-11-23.
+**Coverage:** 321 filings from 2026-11-02 to 2026-11-28.
 
 | Metro | Filings | Live list (updated daily) |
 |---|---|---|
-| New York City | 55 | [pourwire.com/new-york/liquor-license-applications](https://pourwire.com/new-york/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Houston | 48 | [pourwire.com/houston/liquor-license-applications](https://pourwire.com/houston/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| New York City | 53 | [pourwire.com/new-york/liquor-license-applications](https://pourwire.com/new-york/liquor-license-applications?utm_source=github&utm_medium=dataset) |
 | Dallas-Fort Worth | 43 | [pourwire.com/dallas-fort-worth/liquor-license-applications](https://pourwire.com/dallas-fort-worth/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Los Angeles | 34 | [pourwire.com/los-angeles/liquor-license-applications](https://pourwire.com/los-angeles/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Fairfield County, CT | 32 | [pourwire.com/fairfield-ct/liquor-license-applications](https://pourwire.com/fairfield-ct/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Phoenix | 31 | [pourwire.com/phoenix/liquor-license-applications](https://pourwire.com/phoenix/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Austin | 20 | [pourwire.com/austin/liquor-license-applications](https://pourwire.com/austin/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Long Island | 18 | [pourwire.com/long-island/liquor-license-applications](https://pourwire.com/long-island/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| San Antonio | 18 | [pourwire.com/san-antonio/liquor-license-applications](https://pourwire.com/san-antonio/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Buffalo | 12 | [pourwire.com/buffalo/liquor-license-applications](https://pourwire.com/buffalo/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Houston | 43 | [pourwire.com/houston/liquor-license-applications](https://pourwire.com/houston/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Fairfield County, CT | 33 | [pourwire.com/fairfield-ct/liquor-license-applications](https://pourwire.com/fairfield-ct/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Phoenix | 29 | [pourwire.com/phoenix/liquor-license-applications](https://pourwire.com/phoenix/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Los Angeles | 27 | [pourwire.com/los-angeles/liquor-license-applications](https://pourwire.com/los-angeles/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| San Antonio | 20 | [pourwire.com/san-antonio/liquor-license-applications](https://pourwire.com/san-antonio/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Long Island | 16 | [pourwire.com/long-island/liquor-license-applications](https://pourwire.com/long-island/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Austin | 15 | [pourwire.com/austin/liquor-license-applications](https://pourwire.com/austin/liquor-license-applications?utm_source=github&utm_medium=dataset) |
 | Rochester | 10 | [pourwire.com/rochester/liquor-license-applications](https://pourwire.com/rochester/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Hudson Valley | 9 | [pourwire.com/hudson-valley/liquor-license-applications](https://pourwire.com/hudson-valley/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Westchester | 5 | [pourwire.com/westchester/liquor-license-applications](https://pourwire.com/westchester/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Buffalo | 9 | [pourwire.com/buffalo/liquor-license-applications](https://pourwire.com/buffalo/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Hudson Valley | 6 | [pourwire.com/hudson-valley/liquor-license-applications](https://pourwire.com/hudson-valley/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Westchester | 6 | [pourwire.com/westchester/liquor-license-applications](https://pourwire.com/westchester/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Syracuse | 5 | [pourwire.com/syracuse/liquor-license-applications](https://pourwire.com/syracuse/liquor-license-applications?utm_source=github&utm_medium=dataset) |
 | Albany-Capital Region | 4 | [pourwire.com/capital-region/liquor-license-applications](https://pourwire.com/capital-region/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Syracuse | 3 | [pourwire.com/syracuse/liquor-license-applications](https://pourwire.com/syracuse/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Waco-Temple | 3 | [pourwire.com/waco-temple/liquor-license-applications](https://pourwire.com/waco-temple/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Waco-Temple | 2 | [pourwire.com/waco-temple/liquor-license-applications](https://pourwire.com/waco-temple/liquor-license-applications?utm_source=github&utm_medium=dataset) |
 
 ## File
 
