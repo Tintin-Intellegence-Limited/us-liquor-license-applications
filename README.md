@@ -4,26 +4,26 @@ A free, machine-readable list of restaurants and bars that recently filed for a 
 
 This dataset is published by [PourWire](https://pourwire.com/?utm_source=github&utm_medium=dataset), which tracks these filings every day for insurance agents, POS resellers, equipment suppliers and food distributors who sell to new venues.
 
-**Coverage:** 321 filings from 2026-11-02 to 2026-11-28.
+**Coverage:** 261 filings from 2026-11-09 to 2026-12-07.
 
 | Metro | Filings | Live list (updated daily) |
 |---|---|---|
-| New York City | 53 | [pourwire.com/new-york/liquor-license-applications](https://pourwire.com/new-york/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Dallas-Fort Worth | 43 | [pourwire.com/dallas-fort-worth/liquor-license-applications](https://pourwire.com/dallas-fort-worth/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Houston | 43 | [pourwire.com/houston/liquor-license-applications](https://pourwire.com/houston/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Fairfield County, CT | 33 | [pourwire.com/fairfield-ct/liquor-license-applications](https://pourwire.com/fairfield-ct/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Phoenix | 29 | [pourwire.com/phoenix/liquor-license-applications](https://pourwire.com/phoenix/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Los Angeles | 27 | [pourwire.com/los-angeles/liquor-license-applications](https://pourwire.com/los-angeles/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| San Antonio | 20 | [pourwire.com/san-antonio/liquor-license-applications](https://pourwire.com/san-antonio/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Long Island | 16 | [pourwire.com/long-island/liquor-license-applications](https://pourwire.com/long-island/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Austin | 15 | [pourwire.com/austin/liquor-license-applications](https://pourwire.com/austin/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Rochester | 10 | [pourwire.com/rochester/liquor-license-applications](https://pourwire.com/rochester/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Buffalo | 9 | [pourwire.com/buffalo/liquor-license-applications](https://pourwire.com/buffalo/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Hudson Valley | 6 | [pourwire.com/hudson-valley/liquor-license-applications](https://pourwire.com/hudson-valley/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Westchester | 6 | [pourwire.com/westchester/liquor-license-applications](https://pourwire.com/westchester/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| New York City | 50 | [pourwire.com/new-york/liquor-license-applications](https://pourwire.com/new-york/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Dallas-Fort Worth | 45 | [pourwire.com/dallas-fort-worth/liquor-license-applications](https://pourwire.com/dallas-fort-worth/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Houston | 40 | [pourwire.com/houston/liquor-license-applications](https://pourwire.com/houston/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Phoenix | 24 | [pourwire.com/phoenix/liquor-license-applications](https://pourwire.com/phoenix/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| San Antonio | 23 | [pourwire.com/san-antonio/liquor-license-applications](https://pourwire.com/san-antonio/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Los Angeles | 19 | [pourwire.com/los-angeles/liquor-license-applications](https://pourwire.com/los-angeles/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Austin | 12 | [pourwire.com/austin/liquor-license-applications](https://pourwire.com/austin/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Long Island | 11 | [pourwire.com/long-island/liquor-license-applications](https://pourwire.com/long-island/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Buffalo | 8 | [pourwire.com/buffalo/liquor-license-applications](https://pourwire.com/buffalo/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Rochester | 8 | [pourwire.com/rochester/liquor-license-applications](https://pourwire.com/rochester/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Fairfield County, CT | 6 | [pourwire.com/fairfield-ct/liquor-license-applications](https://pourwire.com/fairfield-ct/liquor-license-applications?utm_source=github&utm_medium=dataset) |
 | Syracuse | 5 | [pourwire.com/syracuse/liquor-license-applications](https://pourwire.com/syracuse/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Albany-Capital Region | 4 | [pourwire.com/capital-region/liquor-license-applications](https://pourwire.com/capital-region/liquor-license-applications?utm_source=github&utm_medium=dataset) |
-| Waco-Temple | 2 | [pourwire.com/waco-temple/liquor-license-applications](https://pourwire.com/waco-temple/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Westchester | 5 | [pourwire.com/westchester/liquor-license-applications](https://pourwire.com/westchester/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Albany-Capital Region | 2 | [pourwire.com/capital-region/liquor-license-applications](https://pourwire.com/capital-region/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Hudson Valley | 2 | [pourwire.com/hudson-valley/liquor-license-applications](https://pourwire.com/hudson-valley/liquor-license-applications?utm_source=github&utm_medium=dataset) |
+| Waco-Temple | 1 | [pourwire.com/waco-temple/liquor-license-applications](https://pourwire.com/waco-temple/liquor-license-applications?utm_source=github&utm_medium=dataset) |
 
 ## File
 
@@ -62,7 +62,7 @@ The same public list is available as JSON, no key or signup needed:
 GET https://pourwire.com/api/public/openings?metro=new-york
 ```
 
-- `metro` (required): one of `new-york`, `westchester`, `long-island`, `hudson-valley`, `capital-region`, `rochester`, `buffalo`, `fairfield-ct`, `los-angeles`, `phoenix`, `chicago-suburbs`, `raleigh`, `charlotte`, `greensboro`, `miami`, `tampa`, `orlando`, `houston`, `dallas-fort-worth`, `austin`, `san-antonio` or `waco-temple`
+- `metro` (required): one of `new-york`, `westchester`, `long-island`, `hudson-valley`, `capital-region`, `rochester`, `buffalo`, `fairfield-ct`, `los-angeles`, `phoenix`, `chicago-suburbs`, `raleigh`, `charlotte`, `greensboro`, `miami`, `tampa`, `orlando`, `jacksonville`, `fort-myers-naples`, `sarasota`, `houston`, `dallas-fort-worth`, `austin`, `san-antonio` or `waco-temple`
 - `status` (optional): `new`, `in_buildout` or `approved`
 - `limit` (optional): 1 to 200, default 100
 - `ref` (optional): your app's name, added as `utm_source` on the returned links
